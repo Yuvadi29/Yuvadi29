@@ -98,6 +98,9 @@ const aditya = {
 <br />
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![I Tested 4 AI Image Generators. Which Is Best?](https://ytcards.demolab.com/?id=1_fxhjH4qKM&title=I+Tested+4+AI+Image+Generators.+Which+Is+Best%3F&lang=en&timestamp=1798554616&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=10&duration=801 "I Tested 4 AI Image Generators. Which Is Best?")](https://www.youtube.com/watch?v=1_fxhjH4qKM)
+[![Master n8n with n8n Brand Ambassador Hemant Kadam | Coding Adda | EP 36](https://ytcards.demolab.com/?id=NEnlqfvqFAw&title=Master+n8n+with+n8n+Brand+Ambassador+Hemant+Kadam+%7C+Coding+Adda+%7C+EP+36&lang=en&timestamp=1798209011&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=10&duration=2765 "Master n8n with n8n Brand Ambassador Hemant Kadam | Coding Adda | EP 36")](https://www.youtube.com/watch?v=NEnlqfvqFAw)
+[![How Does AI Generate Images? | AI Image Generator (With Example)](https://ytcards.demolab.com/?id=A7SaAOsY5Vs&title=How+Does+AI+Generate+Images%3F+%7C+AI+Image+Generator+%28With+Example%29&lang=en&timestamp=1797604227&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=10&duration=651 "How Does AI Generate Images? | AI Image Generator (With Example)")](https://www.youtube.com/watch?v=A7SaAOsY5Vs)
 <!-- END YOUTUBE-CARDS -->
 
 <div align="center">
