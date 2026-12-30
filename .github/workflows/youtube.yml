@@ -17,10 +17,9 @@ jobs:
         uses: DenverCoder1/github-readme-youtube-cards@main
         with:
           channel_id: UChVzP7gNOlkymoo000Y9_6Q
-          max_videos: 3
-          card_width: 250
-          card_height: 141
-          border_radius: 10
+          max_videos: 4
+          card_width: 400
+          border_radius: 8
           show_duration: true
           youtube_api_key: ${{ secrets.YOUTUBE_API_KEY }}
       - name: Commit changes
